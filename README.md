@@ -49,13 +49,13 @@ This project was completed collaboratively, with each team member responsible fo
 - Created the three-page interactive Power BI dashboard.
 - Developed the visualizations for executive overview, delivery analysis and logistics decision support.
 
-### Shenaz – Excel Optimization Model
+### Shenaz Khan– Excel Optimization Model
 - Developed the Excel-based logistics optimization model.
 - Worked on hub capacity and order allocation.
 - Conducted sensitivity analysis.
 - Developed scenario comparisons and alternative logistics solutions.
 
-### Tracy – Project Report and Presentation
+### Tracy Mwangi– Project Report and Presentation
 - Prepared and organized the project report.
 - Developed the project presentation.
 - Presented the project findings and supporting documentation.
